@@ -25,7 +25,7 @@ Rscript 07-r-battery-regression/analysis.R --demo
 
 ## Master's thesis code
 
-[Volunteer Scheduling and Fairness Optimization](thesis-volunteer-scheduling/README.md) contains the original `final.py` selected by the author, thesis-specific dependencies and an English execution guide. The optimization source was preserved unchanged; full solver execution has not been independently validated.
+[Volunteer Scheduling and Fairness Optimization](https://github.com/montazertirbati/volunteer-scheduling-thesis) is a standalone repository containing the original `final.py` selected by the author, thesis-specific dependencies and an English execution guide. The optimization source was preserved unchanged; full solver execution has not been independently validated.
 
 ## Capstone project
 
