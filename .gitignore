@@ -17,3 +17,7 @@ outputs/
 *.mp4
 .Rhistory
 .RData
+.venv-thesis/
+*.lic
+thesis-volunteer-scheduling/result/
+thesis-volunteer-scheduling/robustness_table_*.png
