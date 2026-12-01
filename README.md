@@ -23,6 +23,10 @@ Rscript 06-r-app-store-cleaning/analysis.R --demo
 Rscript 07-r-battery-regression/analysis.R --demo
 ```
 
+## Collaborative university project
+
+[Industrial Electric Load Forecasting — Case Studies of AI Implementation](https://github.com/montazertirbati/CaseStudiesOfAIImplementation) is a portfolio fork of the original OVGU team project by Philipp Grill, Vajiheh Montazertorbati and Willem Weiss. The team contributed equally; Vajiheh also shared code outside GitHub. The project compares XGBoost, ARD, KNN and LSTM models. Its README documents the inherited setup and current reproducibility limits.
+
 ## Master's thesis code
 
 [Volunteer Scheduling and Fairness Optimization](https://github.com/montazertirbati/volunteer-scheduling-thesis) is a standalone repository containing the original `final.py` selected by the author, thesis-specific dependencies and an English execution guide. The optimization source was preserved unchanged; full solver execution has not been independently validated.
